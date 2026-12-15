@@ -1,315 +1,167 @@
 <!doctype html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>सत्यवादी वीर तेजाजी क्रिकेट कप सीजन-1</title>
-  <meta name="description" content="सत्यवादी वीर तेजाजी क्रिकेट कप सीजन-1 - टूर्नामेंट की पूरी जानकारी" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12366f">
+  <title>वीर तेजाजी क्रिकेट कप सीजन-1</title>
   <style>
-    :root {
-      --navy: #071d4a;
-      --blue: #123d88;
-      --gold: #ffcc33;
-      --red: #e21e28;
-      --green: #128b3a;
-      --cream: #fffaf0;
-      --ink: #19223a;
+    :root{
+      --navy:#102e67;--blue:#173e79;--gold:#f8ad27;--orange:#e9a428;
+      --green:#159b5a;--ink:#26364c;--pale:#edf3f8;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: #edf3fa;
-      font-family: "Noto Sans Devanagari", "Mangal", "Arial", sans-serif;
+    *{box-sizing:border-box}
+    body{margin:0;font-family:"Noto Sans Devanagari","Arial",sans-serif;color:var(--ink);background:#fff}
+    .topbar{height:26px;background:#fff}
+    .hero{
+      min-height:300px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;
+      padding:34px 12%;background:linear-gradient(135deg,#173a75,#17366d);
+      color:#fff;position:relative;overflow:hidden;
     }
-    .hero {
-      position: relative;
-      overflow: hidden;
-      min-height: 330px;
-      padding: 42px 20px 54px;
-      text-align: center;
-      color: #fff;
-      background:
-        radial-gradient(circle at 15% 50%, rgba(255,255,255,.12) 0 70px, transparent 71px),
-        radial-gradient(circle at 85% 50%, rgba(255,255,255,.12) 0 70px, transparent 71px),
-        linear-gradient(145deg, #071d4a 0%, #174aa1 48%, #8b1d4b 100%);
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: -18px;
-      height: 70px;
-      background: var(--gold);
-      clip-path: polygon(0 48%, 20% 32%, 40% 58%, 60% 30%, 80% 54%, 100% 36%, 100% 100%, 0 100%);
-    }
-    .topline {
-      font-size: clamp(18px, 3vw, 28px);
-      font-weight: 800;
-      color: var(--gold);
-      margin: 0 0 8px;
-    }
-    h1 {
-      max-width: 900px;
-      margin: 0 auto 10px;
-      font-size: clamp(34px, 7vw, 72px);
-      line-height: 1.05;
-      text-transform: uppercase;
-      text-shadow: 0 4px 0 #b42a2f;
-    }
-    h1 span {
-      display: block;
-      color: var(--gold);
-      font-size: .72em;
-      margin-top: 8px;
-    }
-    .season {
-      display: inline-block;
-      position: relative;
-      z-index: 2;
-      margin: 8px 0 12px;
-      padding: 6px 24px;
-      border-radius: 999px;
-      background: var(--red);
-      font-size: clamp(18px, 3vw, 28px);
-      font-weight: 900;
-      border: 3px solid #fff;
-    }
-    .tagline {
-      position: relative;
-      z-index: 2;
-      margin: 0;
-      color: #fff;
-      font-size: clamp(16px, 2.5vw, 23px);
-      font-weight: 800;
-    }
-    .container {
-      width: min(1100px, calc(100% - 28px));
-      margin: -12px auto 40px;
-      position: relative;
-      z-index: 3;
-    }
-    .card {
-      background: #fff;
-      border-radius: 18px;
-      padding: 20px;
-      margin: 14px 0;
-      box-shadow: 0 8px 24px rgba(7,29,74,.12);
-      border: 1px solid rgba(7,29,74,.08);
-    }
-    .card h2 {
-      margin: 0 0 14px;
-      color: #fff;
-      background: linear-gradient(90deg, var(--navy), var(--blue));
-      border-radius: 10px;
-      padding: 10px 14px;
-      font-size: 22px;
-    }
-    .numbered {
-      display: grid;
-      gap: 10px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      counter-reset: points;
-    }
-    .numbered li {
-      counter-increment: points;
-      display: grid;
-      grid-template-columns: 38px 1fr;
-      align-items: start;
-      gap: 10px;
-      font-size: 17px;
-    }
-    .numbered li::before {
-      content: counter(points);
-      display: grid;
-      place-items: center;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: var(--navy);
-      color: #fff;
-      font-weight: 900;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-    }
-    .prize {
-      text-align: center;
-      border: 2px solid #e5b637;
-      border-radius: 14px;
-      padding: 16px 8px;
-      background: linear-gradient(145deg, #fff, #fff7dc);
-    }
-    .prize strong {
-      display: block;
-      color: var(--red);
-      font-size: 28px;
-    }
-    .prize span {
-      display: block;
-      font-weight: 800;
-    }
-    .info-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-    .rules {
-      margin: 0;
-      padding-left: 22px;
-    }
-    .rules li { margin: 7px 0; }
-    .highlight {
-      background: #fff4ca;
-      border-left: 5px solid var(--gold);
-      padding: 12px 14px;
-      border-radius: 8px;
-    }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-    }
-    .contact {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 52px;
-      text-align: center;
-      text-decoration: none;
-      color: #fff;
-      background: var(--blue);
-      border-radius: 10px;
-      padding: 8px;
-      font-weight: 800;
-      transition: transform .15s, background .15s;
-    }
-    .contact:hover { transform: translateY(-2px); background: var(--navy); }
-    .organizer {
-      text-align: center;
-      color: #fff;
-      background: var(--navy);
-      border-radius: 14px;
-      padding: 18px;
-      font-size: 18px;
-    }
-    .organizer strong {
-      display: block;
-      color: var(--gold);
-      font-size: 24px;
-      margin-bottom: 3px;
-    }
-    @media (max-width: 720px) {
-      .hero { min-height: 300px; }
-      .grid { grid-template-columns: 1fr; }
-      .info-grid { grid-template-columns: 1fr; }
-      .contact-grid { grid-template-columns: 1fr 1fr; }
-      .contact:last-child { grid-column: 1 / -1; }
-      .card { padding: 14px; }
+    .hero:before{content:"";position:absolute;left:-50px;bottom:-100px;width:600px;height:210px;border-radius:50%;border:2px solid rgba(255,255,255,.09)}
+    .hero-copy{position:relative;z-index:2}
+    .eyebrow{display:inline-block;background:#b84842;border-radius:20px;padding:7px 13px;font-size:14px;font-weight:800}
+    h1{font-size:clamp(42px,6vw,66px);line-height:.92;margin:16px 0 10px}
+    h1 span{color:#f2a72d}
+    .subtitle{font-size:16px;margin:0 0 18px}
+    .hero-actions{display:flex;gap:10px}
+    .btn{border:0;border-radius:5px;padding:10px 16px;font-weight:800;background:#fff;color:#17366d;text-decoration:none}
+    .btn.gold{background:#f4a928;color:#fff}
+    .cricket-art{position:relative;height:220px}
+    .ball{position:absolute;left:37%;top:62px;width:28px;height:28px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7d48,#ca2d26);box-shadow:0 7px 12px rgba(0,0,0,.2)}
+    .bat{position:absolute;width:150px;height:32px;right:18%;top:103px;border-radius:8px 25px 8px 8px;background:linear-gradient(90deg,#e8a257,#d88a32);transform:rotate(-54deg);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+    .bat:after{content:"";position:absolute;left:-58px;top:7px;width:64px;height:12px;border-radius:8px;background:#dc9b58}
+    .hero{border-bottom:5px solid #f2a72d}
+    section{padding:28px 12%}
+    .section-title{text-align:center;font-size:27px;margin:0 0 22px;color:#1c385f}
+    .section-title:after{content:"";display:block;width:34px;height:3px;margin:10px auto 0;background:#f2a72d}
+    .quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+    .quick-card{border:1px solid #edf0f4;border-radius:9px;text-align:center;padding:16px 8px;background:#fff;box-shadow:0 5px 14px rgba(25,55,100,.06)}
+    .quick-card:nth-child(1){border-top:3px solid #3e73c2}.quick-card:nth-child(2){border-top:3px solid #edb94a}.quick-card:nth-child(3){border-top:3px solid #23a766}.quick-card:nth-child(4){border-top:3px solid #d7b14a}
+    .icon{font-size:23px;display:block;margin-bottom:5px}.quick-card strong{display:block;font-size:15px}.quick-card span:last-child{font-size:12px;color:#65728a}
+    .prize-band{background:var(--navy);padding:26px 12% 32px}
+    .prize-band .section-title{color:#fff}.prize-band .section-title:after{background:#f2a72d}
+    .prizes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .prize{height:122px;border-radius:8px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#fff;text-align:center}
+    .prize:nth-child(1){background:#fff0c8}.prize:nth-child(2){background:#eaf2fb}.prize:nth-child(3){background:#ffd7b9}
+    .prize .cup{font-size:28px}.prize span:nth-child(2){font-size:12px}.prize strong{font-size:25px}
+    .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .info-box{background:#fff;border:1px solid #edf0f4;border-radius:9px;padding:18px;box-shadow:0 5px 14px rgba(25,55,100,.05)}
+    .info-box h3{margin:0 0 12px;font-size:15px;text-align:left;color:#253650}
+    .info-box ul{list-style:none;margin:0;padding:0}.info-box li{font-size:13px;margin:10px 0;padding-left:23px;position:relative}
+    .info-box li:before{content:"✓";position:absolute;left:0;top:-1px;width:15px;height:15px;border-radius:50%;background:#e7f6ed;color:#159b5a;text-align:center;font-size:11px;font-weight:900}
+    .rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .rule{display:grid;grid-template-columns:36px 1fr;align-items:center;min-height:58px;border:1px solid #edf0f4;border-radius:8px;padding:8px 12px;font-size:13px;box-shadow:0 4px 10px rgba(25,55,100,.04)}
+    .number{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#183f79;color:#fff;font-weight:900}
+    .dates-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .date{border:1px solid #edf0f4;border-radius:8px;padding:16px 8px;text-align:center;box-shadow:0 4px 12px rgba(25,55,100,.04)}
+    .date strong{display:block;color:#d84a3e;font-size:18px}.date span{font-size:11px;color:#68758a}
+    .contact-section{background:var(--navy);color:#fff;padding:24px 12%}
+    .contact-section .section-title{color:#fff}.contact-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+    .contact{height:58px;display:grid;place-items:center;border-radius:7px;background:#173a72;color:#fff;text-decoration:none;font-size:12px;font-weight:800}
+    .organizer{margin:10px 0 0;padding:12px;text-align:center;border-radius:7px;background:#f1a72b;color:#17366d;font-size:12px;font-weight:800}
+    footer{text-align:center;color:#fff;background:#102a59;padding:14px;font-size:11px}
+    @media(max-width:760px){
+      .topbar{height:8px}.hero{grid-template-columns:1fr;min-height:285px;padding:30px 7%}
+      h1{font-size:44px}.cricket-art{position:absolute;right:-40px;bottom:-25px;width:230px;opacity:.88}.hero-copy{z-index:3}
+      section{padding:26px 7%}.quick-grid{grid-template-columns:1fr 1fr}.prize-band{padding:24px 7%}
+      .prizes{gap:8px}.prize{height:112px}.prize strong{font-size:20px}.prize span:nth-child(2){font-size:10px}
+      .info-grid,.rules-grid{grid-template-columns:1fr}.dates-grid{grid-template-columns:1fr}.contact-section{padding:22px 7%}
+      .contact-grid{grid-template-columns:1fr 1fr}.contact:last-child{grid-column:1/-1}.section-title{font-size:23px}
     }
   </style>
 </head>
 <body>
+  <div class="topbar"></div>
   <header class="hero">
-    <p class="topline">।। श्री वीर तेजाजी महाराज की जय ।।</p>
-    <h1>सत्यवादी वीर तेजाजी <span>क्रिकेट कप</span></h1>
-    <div class="season">सीजन-1</div>
-    <p class="tagline">टूर्नामेंट के नियम एवं महत्वपूर्ण जानकारी</p>
+    <div class="hero-copy">
+      <div class="eyebrow">सीजन-1 • तारीख एवं स्थान</div>
+      <h1>सत्यवादी वीर <span>तेजाजी</span><br>क्रिकेट कप</h1>
+      <p class="subtitle">"खेल की भावना के साथ मैदान में बहादुरी और खेल भावना"</p>
+      <div class="hero-actions"><a class="btn gold" href="#details">पूरा विवरण</a><a class="btn" href="#contact">संपर्क करें</a></div>
+    </div>
+    <div class="cricket-art"><div class="ball"></div><div class="bat"></div></div>
   </header>
 
-  <main class="container">
-    <section class="card">
-      <h2>टूर्नामेंट की मुख्य जानकारी</h2>
-      <ol class="numbered">
-        <li><div><b>टूर्नामेंट की शुरुआत:</b> क्रिकेट टूनार्मेंट 5 जनवरी 2027 से प्रारंभ होगा।</div></li>
-        <li><div><b>टीमों की संख्या:</b> कुल 32 टीमें ही प्रवेश दिया जाएगा। प्रवेश पहले आए पहले पावे के आधार पर दिया जाएगा।</div></li>
-        <li><div><b>प्रवेश शुल्क:</b> प्रत्येक टीम का प्रवेश शुल्क ₹8,500/- रहेगा। साथ ही प्रत्येक 15 सदस्यीय टीम की टूर्नामेंट की डी-पार्श जमा करनी होगी।</div></li>
-        <li><div><b>पुरस्कार राशि:</b></div></li>
-      </ol>
-      <div class="grid" style="margin-top:12px">
-        <div class="prize"><span>द्वितीय पुरस्कार</span><strong>₹71,000/-</strong></div>
-        <div class="prize"><span>प्रथम पुरस्कार</span><strong>₹1,11,000/-</strong></div>
-        <div class="prize"><span>तृतीय पुरस्कार</span><strong>₹31,000/-</strong></div>
+  <section id="details">
+    <h2 class="section-title">टूर्नामेंट सारांश</h2>
+    <div class="quick-grid">
+      <div class="quick-card"><span class="icon">🏆</span><strong>टूर्नामेंट शुरू</strong><span>5 जनवरी 2027</span></div>
+      <div class="quick-card"><span class="icon">👥</span><strong>टीमों की संख्या</strong><span>कुल 32 टीम</span></div>
+      <div class="quick-card"><span class="icon">💰</span><strong>प्रवेश शुल्क</strong><span>₹8,500 प्रति टीम</span></div>
+      <div class="quick-card"><span class="icon">🏆</span><strong>प्रवेश शुल्क</strong><span>₹71,000</span></div>
+    </div>
+  </section>
+
+  <section class="prize-band">
+    <h2 class="section-title">पुरस्कार राशि</h2>
+    <div class="prizes">
+      <div class="prize"><span class="cup">🏆</span><span>द्वितीय पुरस्कार</span><strong>₹71,000</strong></div>
+      <div class="prize"><span class="cup">🥈</span><span>तृतीय पुरस्कार</span><strong>₹31,000</strong></div>
+      <div class="prize"><span class="cup">🥉</span><span>प्रथम पुरस्कार</span><strong>₹11,000</strong></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">महत्वपूर्ण जानकारी</h2>
+    <div class="info-grid">
+      <div class="info-box">
+        <h3>किट और सुविधाएँ</h3>
+        <ul>
+          <li>टीम की प्रवास के लिए जाट समुचित खाते में रहने की व्यवस्था</li>
+          <li>सर्वश्रेष्ठ ग्राहक: बैट या बैट के साथ ₹1000 मूल्य ट्रॉफी</li>
+          <li>मैन ऑफ द सीरीज: जाटो बैट या बैट के साथ ट्रॉफी</li>
+          <li>विस्तृत स्थान निर्धारित: ASICS कंपनी के जूते एवं ट्रॉफी</li>
+        </ul>
       </div>
-    </section>
-
-    <section class="card">
-      <div class="info-grid">
-        <div>
-          <h2>खिलाड़ियों का प्रवास एवं सुविधाएं</h2>
-          <p>पूरे भारतवर्ष के आए समागल के खिलाड़ियों का डिपल 5 में सत्र में रहना लगेगा।</p>
-          <h3>व्यक्तिगत पुरस्कार एवं सम्मान</h3>
-          <ul>
-            <li><b>मैन ऑफ द सीरीज:</b> ट्रॉर्सी (Tyka) कंपनी का ट्रे-सूट एवं ट्रॉफी।</li>
-            <li><b>सर्वश्रेष्ठ बल्लेबाज:</b> बैट एवं ट्रॉफी।</li>
-            <li><b>सर्वश्रेष्ठ गेंदबाज:</b> ASICS कंपनी के जूते एवं ट्रॉफी।</li>
-            <li><b>मैन ऑफ द मैच:</b> प्रत्येक मैच में उत्कृष्ट प्रदर्शन वाले खिलाड़ी को पुरस्कार दिया जाएगा।</li>
-          </ul>
-        </div>
-        <div>
-          <h2>आयोजनकर्ता एवं प्रोपर व्यवस्था</h2>
-          <p>इस टूर्नामेंट का आयोजन जाट समुचित सम्मेलन क्लब, बालोतरा द्वारा किया जा रहा है।</p>
-          <p><b>प्रतिभा सम्मान समारोह:</b> यह भी ही यह कार्यक्रम के दौरान आयोजित किया जाएगा।</p>
-          <p><b>विशेष पुरस्कार परिते:</b> इस अवसर पर स्वच्छता के लिए एक नहीं वाली टेनिस टीम को सम्मा सम्मान मिलेगा।</p>
-          <p>इस अवसर पर बालोतरा जिलें के विभिन्न स्कूलों एवं कॉलेज के लगभग पूरे समाज को आमंत्रित किया गया है।</p>
-        </div>
+      <div class="info-box">
+        <h3>सावधानी और भुगतान</h3>
+        <ul>
+          <li>प्रति टीम 1₹ 500/- प्रवेश शुल्क निर्धारित</li>
+          <li>प्रवेश के बाद टीमों के नाम में परिवर्तन नहीं</li>
+          <li>हर टूर्नामेंट में 32 टीमें ही हो सकती हैं</li>
+          <li>पेनाल्टी राशि बीस का समय में जमा की जाएगी</li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="card">
-      <h2>खिलाड़ियों की भागीदारी एवं टीम नियम</h2>
-      <ul class="rules">
-        <li>प्रत्येक टीम में 15 खिलाड़ियों की अनुमति होगी।</li>
-        <li><b>टीम स्तर का नियम:</b> एक टीम में कोई भी विदेशी खिलाड़ी नहीं खेल सकता।</li>
-        <li>किसी टीम का एक खिलाड़ी एक से अधिक टीमों में भाग नहीं ले सकेगा।</li>
-        <li>डी-पार्श जमा करने के पश्चात खिलाड़ी की पहचान बदलने की अनुमति नहीं होगी।</li>
-      </ul>
-    </section>
+  <section>
+    <h2 class="section-title">विशेष नियम एवं निर्देश</h2>
+    <div class="rules-grid">
+      <div class="rule"><span class="number">1</span><span>अंपायर का निर्णय अंतिम माना जाएगा।</span></div>
+      <div class="rule"><span class="number">2</span><span>प्रत्येक टीम को एक रिव्यू दिया जाएगा।</span></div>
+      <div class="rule"><span class="number">3</span><span>प्रतीक्षा के दौरान टीमों के लिए 30 मिनट मिलेगी।</span></div>
+      <div class="rule"><span class="number">4</span><span>मैच के दौरान सभी खिलाड़ियों को समय मिलना जरूरी है।</span></div>
+      <div class="rule"><span class="number">5</span><span>बारिश की स्थिति में 30 मिनट में साई टीम को निर्णय प्राप्त होगा।</span></div>
+      <div class="rule"><span class="number">6</span><span>सभी खिलाड़ी केवल एक टीम से ही खेल सकेंगे।</span></div>
+      <div class="rule"><span class="number">7</span><span>किसी भी खिलाड़ी की भलाई या नियम विरुद्ध में उसे बाहर किया जाएगा।</span></div>
+      <div class="rule"><span class="number">8</span><span>टीमों का समय से 30 मिनट पहले पहुंचना आवश्यक है।</span></div>
+      <div class="rule"><span class="number">9</span><span>प्रथम से मध्य में सभी टीमों के मैच निर्णय रहेंगे।</span></div>
+      <div class="rule"><span class="number">10</span><span>आयोजन समिति का निर्णय सभी के लिए अंतिम माना जाएगा।</span></div>
+    </div>
+  </section>
 
-    <section class="card">
-      <h2>नियमित नियम एवं निर्देश</h2>
-      <ol class="rules">
-        <li>LBW के अलावा सभी नियम लागू होंगे।</li>
-        <li>अंपायर का निर्णय अंतिम निर्णय होगा।</li>
-        <li>हर टीम के पास 1 रिव्यू (रिस्सो) मौजूद रहेगा।</li>
-        <li>किसी समय पर नहीं आने की स्थिति में ऑवर फीवर की कटौती होगी।</li>
-        <li>मैच के दौरान बार बारिश की स्थिति में केवल फीवर के टीम कैसा ही अपचार री जाय जाएगा, बाकी सभी खिलाड़ी अंपायर के फैसले से ही मानेंगे।</li>
-        <li>फॉलोस्टर एवं अंतिम निर्णय आयोजन समिति का रहेगा।</li>
-        <li>किसी भी खिलाड़ी की भला (मानक पायल) अच्छे में नहीं जाने पर उसे मैच खेलने की अनुमति नहीं होगी।</li>
-        <li>सभी टीम अपने मैच के निर्धारित समय से 30 मिनट पहले पहुंचना आवश्यक है।</li>
-        <li>इस प्रतियोगिता में सभी नियमों का पालन करना अनिवार्य है, अन्यथा संबंधित टीम को टूर्नामेंट से बाहर किया जा सकता है।</li>
-      </ol>
-    </section>
+  <section>
+    <h2 class="section-title">महत्वपूर्ण तिथियाँ</h2>
+    <div class="dates-grid">
+      <div class="date"><strong>25 दिसंबर 2026</strong><span>अंतिम प्रवास एवं तिथि</span></div>
+      <div class="date"><strong>25 दिसंबर 2026</strong><span>टीम प्रवास एवं खिलाड़ी विवरण देय</span></div>
+      <div class="date"><strong>5 जनवरी 2027</strong><span>टूर्नामेंट शुभारम्भ</span></div>
+    </div>
+  </section>
 
-    <section class="card">
-      <h2>महत्वपूर्ण अंतिम तिथियां</h2>
-      <div class="grid">
-        <div class="prize"><span>टीम प्रवास एवं अंतिम तिथि</span><strong>25 दिसंबर 2026</strong></div>
-        <div class="prize"><span>प्रविणा सम्मान हेतु प्रमाण-पत्र जमा कराने की अंतिम तिथि</span><strong>25 दिसंबर 2026</strong></div>
-      </div>
-    </section>
-
-    <section class="card">
-      <h2>संपर्क करें</h2>
-      <div class="contact-grid">
-        <a class="contact" href="tel:+919460089693">जगदीश जावड़ — 9460089693</a>
-        <a class="contact" href="tel:+919166736274">डॉ. कमल चौधरी — 9166736274</a>
-        <a class="contact" href="tel:+919413335411">लव कुश पुजिया — 9413335411</a>
-        <a class="contact" href="tel:+916375734500">मोहन डोट — 6375734500</a>
-        <a class="contact" href="tel:+919166168902">भंवर मारू — 9166168902</a>
-      </div>
-    </section>
-
-    <footer class="organizer">
-      <strong>आयोजक: जाट यूनिटी स्मृति क्लब, बालोतरा</strong>
-      हमरूद्रा — खेप, पत्रा, लाइवन क्लासेज
-    </footer>
-  </main>
+  <section class="contact-section" id="contact">
+    <h2 class="section-title">टीम पंजीकरण और संपर्क</h2>
+    <div class="contact-grid">
+      <a class="contact" href="tel:+919460089693">9460089693</a>
+      <a class="contact" href="tel:+919413335411">9413335411</a>
+      <a class="contact" href="tel:+916375734500">6375734500</a>
+      <a class="contact" href="tel:+919166736274">9166736274</a>
+      <a class="contact" href="tel:+919166168902">9166168902</a>
+    </div>
+    <div class="organizer">आयोजक: जाट यूनिटी स्मृति क्लब, बालोतरा</div>
+  </section>
+  <footer>वीर तेजाजी क्रिकेट कप • सीजन-1 • 2027</footer>
 </body>
 </html>
